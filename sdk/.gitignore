@@ -1,0 +1,7 @@
+.vscode
+output
+analyzerJson
+interim_binary
+build.log
+__pycache__
+*.hiproj
